@@ -1,21 +1,21 @@
 <h1 align="center">Hi, I'm Nithya Dharshini </h1>
 
-<p align="center"><b>A tech-curious fresher looking to connect, learn and contribute</b></p>
+<p align="center"><b>A tech-curious fresher looking to connect, learn and contribute in the following roles</b></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=8B5CF6&center=true&vCenter=true&width=500&lines=Data+Scientist;Data+Analyst;ML+Engineer;Business+Analyst;AI+Product+Engineer" alt="Data Scientist · Data Analyst · ML Engineer · Business Analyst · AI Product Engineer" />
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1XpWFHV6qieJtYhtHdeP8QXatGNp3woSZ/view">MSc Data Science, University of Bristol</a>
+  <a href="https://drive.google.com/file/d/1XpWFHV6qieJtYhtHdeP8QXatGNp3woSZ/view"><img src="https://img.shields.io/badge/MSc_Data_Science,_University_of_Bristol-0d1117?style=for-the-badge" alt="MSc Data Science, University of Bristol" /></a>
   <br/>
-  <a href="https://drive.google.com/file/d/1XiA-u1y_NX2rPRKFMnA4YVhAZjKA5QIq/view">BTech CSE, Shiv Nadar University Chennai</a>
+  <a href="https://drive.google.com/file/d/1XiA-u1y_NX2rPRKFMnA4YVhAZjKA5QIq/view"><img src="https://img.shields.io/badge/BTech_CSE,_Shiv_Nadar_University_Chennai-0d1117?style=for-the-badge" alt="BTech CSE, Shiv Nadar University Chennai" /></a>
 </p>
 
+<p align="center">
   <a href="https://www.linkedin.com/in/nithya-dharshini-uthayasankar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:nithyadharshiniu3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
-
 ---
 
 <img src="assets/h-about.svg" width="100%" alt="About Me" />
