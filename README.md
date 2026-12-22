@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1XpWFHV6qieJtYhtHdeP8QXatGNp3woSZ" alt="MSc Data Science, University of Bristol" width="400"/>
+  <a href="https://drive.google.com/file/d/1XpWFHV6qieJtYhtHdeP8QXatGNp3woSZ/view">MSc Data Science, University of Bristol</a>
   <br/>
-  <img src="https://drive.google.com/uc?export=view&id=1XiA-u1y_NX2rPRKFMnA4YVhAZjKA5QIq" alt="BTech CSE, Shiv Nadar University Chennai" width="400"/>
+  <a href="https://drive.google.com/file/d/1XiA-u1y_NX2rPRKFMnA4YVhAZjKA5QIq/view">BTech CSE, Shiv Nadar University Chennai</a>
 </p>
 
   <a href="https://www.linkedin.com/in/nithya-dharshini-uthayasankar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
