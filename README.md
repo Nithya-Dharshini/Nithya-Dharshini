@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Nithya Dharshini Uthayasankar</h1>
 
-<p align="center"><b>A tech-curious fresher looking to connect, learn and contribute in the following roles</b></p>
+<p align="center"><b>A tech-curious fresher looking to connect, learn and contribute</b></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=8B5CF6&center=true&vCenter=true&width=500&lines=Data+Scientist;Data+Analyst;ML+Engineer;Business+Analyst;AI+Product+Engineer" alt="Data Scientist · Data Analyst · ML Engineer · Business Analyst · AI Product Engineer" />
@@ -51,15 +51,13 @@ Authored detailed technical reports and presented findings on clustering for mis
 A community-led education startup with 200+ active members
 
 ---
-
 <img src="assets/h-proj.svg" width="100%" alt="Featured Projects" />
 
 <p align="center">
-<img src="assets/card-heritage.svg" width="32%" alt="Heritage Photo Archive AI, MSc Dissertation · UKAHT: CLIP and Florence-2 for descriptions, tags and search; 1,009-image archive, deployed on AWS; Human review for uncertain results" />
+<a href="https://github.com/Nithya-Dharshini/AI-metadata-system_UKAHT"><img src="assets/card-heritage.svg" width="32%" alt="Heritage Photo Archive AI, MSc Dissertation · UKAHT: CLIP and Florence-2 for descriptions, tags and search; 1,009-image archive, deployed on AWS; Human review for uncertain results" /></a>
 <img src="assets/card-radar.svg" width="32%" alt="Radar Signal Deinterleaving, ML Research Intern · DRDO: Real-time models that separate mixed radar signals; Clustering on synthetic and real-world data; Technical reports and presentations" />
 <a href="https://github.com/Nithya-Dharshini/VoiceAssistant_Using_ChatGPT"><img src="assets/card-voice.svg" width="32%" alt="Voice Assistant, Personal project: A voice assistant built using ChatGPT" /></a>
 </p>
-
 ---
 
 <img src="assets/h-exp.svg" width="100%" alt="Experience" />
