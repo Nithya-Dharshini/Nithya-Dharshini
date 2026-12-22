@@ -64,7 +64,7 @@ A community-led education startup with 200+ active members
 
 <img src="assets/h-exp.svg" width="100%" alt="Experience" />
 
-<img src="assets/timeline.svg" width="100%" alt="Data Science &amp; CV Developer (MSc Dissertation), UK Antarctic Heritage Trust × University of Bristol, Jun – Sep 2026; Lead Data Science Consultant &amp; Project Advisor, 180 Degrees Consulting Bristol, Oct – Dec 2025; ML &amp; Data Science Intern, Econ Systems, Chennai, Aug – Sep 2025; Machine Learning Research Intern,  Defence Research and Development Organisation, CASDIC, Bangalore, Jan – Apr 2025; Product Management Intern &amp; Fellow, Foruppo, Remote, May – Nov 2024; ML Research Intern, IIITDM Kancheepuram, Chennai, May – Jul 2024; Co-creator, Wizoona, Jul 2024 – Present" />
+<img src="assets/timeline.svg" width="100%" alt="Data Science &amp; CV Developer (MSc Dissertation), UK Antarctic Heritage Trust × University of Bristol, Jun – Sep 2026; Lead Data Science Consultant &amp; Project Advisor, 180 Degrees Consulting Bristol, Oct – Dec 2025; ML &amp; Data Science Intern, Econ Systems, Chennai, Aug – Sep 2025; Machine Learning Research Intern,  DRDO, CASDIC, Bangalore, Jan – Apr 2025; Product Management Intern &amp; Fellow, Foruppo, Remote, May – Nov 2024; ML Research Intern, IIITDM, Chennai, May – Jul 2024; Co-creator, Wizoona, Jul 2024 – Present" />
 
 ---
 
