@@ -52,11 +52,12 @@ Taken from idea to Product Hunt launch
 
 ---
 
+<img src="assets/h-proj.svg" width="100%" alt="Featured Projects" />
 <p align="center">
-<a href="https://github.com/Nithya-Dharshini/AI-metadata-system_UKAHT"><img src="assets/card-heritage.svg" width="32%" alt="Heritage Photo Archive AI, MSc Dissertation · UKAHT: CLIP and Florence-2 for descriptions, tags and search; 1,009-image archive, deployed on AWS; Human review for uncertain results. Click to open repo" /></a>
+<a href="https://github.com/Nithya-Dharshini/AI-metadata-system_UKAHT"><img src="assets/card-heritage.svg" width="32%" alt="AI Metadata System, MSc Dissertation · UKAHT: CLIP and Florence-2 for descriptions, tags and search; 1,009-image archive, deployed on AWS; Human review for uncertain results. Click to open repo" /></a>
 <a href="https://github.com/Nithya-Dharshini/radar-signal-deinterleaving_DRDO"><img src="assets/card-radar.svg" width="32%" alt="Radar Signal Deinterleaving, ML Research Intern · DRDO: Real-time models that separate mixed radar signals; Clustering on synthetic radar pulse data; Technical reports and presentations. Click to open repo" /></a>
 </p>
-<img src="assets/h-proj.svg" width="100%" alt="Featured Projects" />
+
 
 ---
 
@@ -116,7 +117,5 @@ Certified by CSSC in process optimisation, efficiency improvement and AI integra
 <img src="https://img.shields.io/badge/DELF_A1_%26_A2_%C2%B7_2018-db2777?style=for-the-badge" alt="DELF A1 &amp; A2 · 2018" /><br/>
 French language certifications from the Ministry of Education, France, up to A2 level.
 
-<img src="https://img.shields.io/badge/Event_Head%2C_Invente_%C2%B7_2024-0d9488?style=for-the-badge" alt="Event Head, Invente · 2024" /><br/>
-Led the CP-based technical event from planning to execution, including sponsorship and outreach.
 
 
