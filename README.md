@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  ![MSc Data Science, University of Bristol](https://drive.google.com/file/d/1XpWFHV6qieJtYhtHdeP8QXatGNp3woSZ/view?usp=sharing)<br/>
-  ![BTech CSE, Shiv Nadar University Chennai](https://drive.google.com/file/d/1XiA-u1y_NX2rPRKFMnA4YVhAZjKA5QIq/view?usp=sharing)
+  <img src="https://drive.google.com/uc?export=view&id=1XpWFHV6qieJtYhtHdeP8QXatGNp3woSZ" alt="MSc Data Science, University of Bristol" width="400"/>
+  <br/>
+  <img src="https://drive.google.com/uc?export=view&id=1XiA-u1y_NX2rPRKFMnA4YVhAZjKA5QIq" alt="BTech CSE, Shiv Nadar University Chennai" width="400"/>
 </p>
 
-<p align="center">
   <a href="https://www.linkedin.com/in/nithya-dharshini-uthayasankar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:nithyadharshiniu3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
