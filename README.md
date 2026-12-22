@@ -16,10 +16,9 @@
   <a href="mailto:nithyadharshiniu3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-
 ---
 
-## About Me
+<img src="assets/h-about.svg" width="100%" alt="About Me" />
 
 I've always been the type to ask "why?" Why does this trend happen? Why do users behave this way? That curiosity led me to data, and it kept me learning through one internship after another.
 
@@ -27,95 +26,43 @@ It took me to the prestigious DRDO for machine learning research, then to leadin
 
 Honestly, there's a pretty high chance you'll bump into me at a workshop or tech event. I enjoy the tech conversations, and I share what I learn through **#TechTeaWithNithya**, spilling the tea on AI, analytics and data with takeaways you can actually use.
 
-I'm always up to learn, collaborate and build where data, design and product thinking meet.
+I'm always up to learn, collaborate and build where data, design and product thinking meet. 
 
 ---
 
-## Featured Projects
+<img src="assets/h-high.svg" width="100%" alt="Highlights" />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Heritage Photo Archive AI</h3>
-      <p><em>MSc Dissertation · UK Antarctic Heritage Trust</em></p>
-      <p>CLIP and Florence-2 for descriptions, controlled-vocabulary tagging and semantic search across a 1,009-image heritage archive.</p>
-      <p><strong>Highlights</strong></p>
-      <ul>
-        <li>Deployed on AWS</li>
-        <li>Human review for uncertain results</li>
-      </ul>
-      <p><sub>Python · CLIP · Florence-2 · AWS</sub></p>
-      <p><em>Repository link can be added when the project is cleared for public sharing.</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Radar Signal Deinterleaving</h3>
-      <p><em>Machine Learning Research Intern · DRDO CASDIC</em></p>
-      <p>Machine learning approaches to separating mixed radar signals using clustering on synthetic and real-world data.</p>
-      <p><strong>Highlights</strong></p>
-      <ul>
-        <li>Evaluated multiple clustering approaches</li>
-        <li>Authored technical reports and presented findings</li>
-      </ul>
-      <p><sub>Python · Machine Learning · Clustering</sub></p>
-      <p><em>Repository link can be added if the work is approved for public sharing.</em></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/Nithya-Dharshini/VoiceAssistant_Using_ChatGPT">Voice Assistant ↗</a></h3>
-      <p><em>Personal Project</em></p>
-      <p>A voice assistant built using ChatGPT.</p>
-      <p><sub>Python · ChatGPT</sub></p>
-      <p><a href="https://github.com/Nithya-Dharshini/VoiceAssistant_Using_ChatGPT">View repository →</a></p>
-    </td>
-  </tr>
-</table>
+<img src="https://img.shields.io/badge/Client--recognised_dissertation-7c3aed?style=for-the-badge" alt="Client-recognised dissertation" /><br/>
+Selected for a feature on the UK Antarctic Heritage Trust's official website
+
+<img src="https://img.shields.io/badge/60.2%25_%E2%86%92_64.7%25_mAP-db2777?style=for-the-badge" alt="60.2% → 64.7% mAP" /><br/>
+Improved a custom YOLOv7 model at Econ Systems
+
+<img src="https://img.shields.io/badge/2_digital_products-0d9488?style=for-the-badge" alt="2 digital products" /><br/>
+Taken from idea to Product Hunt launch
+
+<img src="https://img.shields.io/badge/A_client_who_came_back-2563eb?style=for-the-badge" alt="A client who came back" /><br/>
+Advised the next project cycle for the same NGO at 180 Degrees Consulting
+
+<img src="https://img.shields.io/badge/DRDO_research-c026d3?style=for-the-badge" alt="DRDO research" /><br/>
+Authored detailed technical reports and presented findings on clustering for mission-critical defence systems
+
+<img src="https://img.shields.io/badge/Co--creator_of_Wizoona-0891b2?style=for-the-badge" alt="Co-creator of Wizoona" /><br/>
+A community-led education startup with 200+ active members
 
 ---
 
-## Highlights
+<img src="assets/h-proj.svg" width="100%" alt="Featured Projects" />
 
-<div align="left">
-
-**Client-recognised MSc dissertation**
-
-Selected for a feature on the UK Antarctic Heritage Trust's official website.
-
-<br/>
-
-**YOLOv7 model improvement · 60.2% → 64.7% mAP**
-
-Improved a custom YOLOv7 model at Econ Systems.
-
-<br/>
-
-**2 digital products launched**
-
-Taken from idea to Product Hunt launch.
-
-<br/>
-
-**Returning consulting client**
-
-Advised the next project cycle for the same NGO at 180 Degrees Consulting.
-
-<br/>
-
-**DRDO research**
-
-Authored detailed technical reports and presented findings on clustering for mission-critical defence systems.
-
-<br/>
-
-**Co-creator of Wizoona**
-
-A community-led education startup with 200+ active members.
-
-</div>
+<p align="center">
+<img src="assets/card-heritage.svg" width="32%" alt="Heritage Photo Archive AI, MSc Dissertation · UKAHT: CLIP and Florence-2 for descriptions, tags and search; 1,009-image archive, deployed on AWS; Human review for uncertain results" />
+<img src="assets/card-radar.svg" width="32%" alt="Radar Signal Deinterleaving, ML Research Intern · DRDO: Real-time models that separate mixed radar signals; Clustering on synthetic and real-world data; Technical reports and presentations" />
+<a href="https://github.com/Nithya-Dharshini/VoiceAssistant_Using_ChatGPT"><img src="assets/card-voice.svg" width="32%" alt="Voice Assistant, Personal project: A voice assistant built using ChatGPT" /></a>
+</p>
 
 ---
 
-## Experience
+<img src="assets/h-exp.svg" width="100%" alt="Experience" />
 
 <img src="assets/timeline.svg" width="100%" alt="Data Science &amp; CV Developer (MSc Dissertation), UK Antarctic Heritage Trust × University of Bristol, Jun – Sep 2026; Lead Data Science Consultant &amp; Project Advisor, 180 Degrees Consulting Bristol, Oct – Dec 2025; ML &amp; Data Science Intern, Econ Systems, Chennai, Aug – Sep 2025; Machine Learning Research Intern, DRDO, CASDIC, Bangalore, Jan – Apr 2025; Product Management Intern &amp; Fellow, Foruppo, Remote, May – Nov 2024; Research Intern, IIITDM, Chennai, May – Jul 2024; Co-creator, Wizoona, Jul 2024 – Present" />
 
@@ -145,67 +92,46 @@ A community-led education startup with 200+ active members.
 
 ---
 
-## Achievements
+<img src="assets/h-ach.svg" width="100%" alt="Achievements" />
 
-**Bristol PLUS Award · 2026**
-
+<img src="https://img.shields.io/badge/Bristol_Plus_Award_%C2%B7_2026-db2777?style=for-the-badge" alt="Bristol Plus Award · 2026" /><br/>
 Recognised among the top 5% of University of Bristol students for this employability award.
 
-<br/>
-
-**ACM India Winter School · 2024**
-
-Selected from national applicants for expert-led sessions on algorithms for Big Data and Machine Learning.
-
-<br/>
-
-**Young Trailblazer Fellow · 2024**
-
+<img src="https://img.shields.io/badge/Young_Trailblazer_Fellow_%C2%B7_2024-0d9488?style=for-the-badge" alt="Young Trailblazer Fellow · 2024" /><br/>
 Selected for Wizoona's leadership programme, with direct mentorship from the founder and hands-on experience in team management and public speaking.
 
+<img src="https://img.shields.io/badge/ACM_India_Winter_School_%C2%B7_2024-2563eb?style=for-the-badge" alt="ACM India Winter School · 2024" /><br/>
+Selected from national applicants for expert-led sessions on algorithms for Big Data and Machine Learning.
+
 <details>
-<summary><strong>More achievements</strong></summary>
+<summary><b>More achievements</b></summary>
+<br/>
 
-**ETH Oxford Hackathon · 2026**
-
+<img src="https://img.shields.io/badge/ETH_Oxford_Hackathon_%C2%B7_2026-c026d3?style=for-the-badge" alt="ETH Oxford Hackathon · 2026" /><br/>
 Built AI-focused applications with a cross-functional team, and explored blockchain workflows with Sui and Move.
 
-<br/>
-
-**iCamp Hackathon Runner-up · 2023**
-
+<img src="https://img.shields.io/badge/iCamp_Hackathon_Runner--up_%C2%B7_2023-0891b2?style=for-the-badge" alt="iCamp Hackathon Runner-up · 2023" /><br/>
 Built a generative AI proof of concept on OpenAI, at the event by Ainsurtech & AJMS Global.
 
-<br/>
-
-**Toastmasters' Gavel Club**
-
+<img src="https://img.shields.io/badge/Toastmasters%27_Gavel_Club-4f46e5?style=for-the-badge" alt="Toastmasters&#x27; Gavel Club" /><br/>
 Trained in public speaking, served as Sergeant-at-Arms and won interschool table topics and evaluation contests.
 
-<br/>
-
-**Lean Six Sigma AI Yellow Belt · 2024**
-
+<img src="https://img.shields.io/badge/Lean_Six_Sigma_AI_Yellow_Belt_%C2%B7_2024-7c3aed?style=for-the-badge" alt="Lean Six Sigma AI Yellow Belt · 2024" /><br/>
 Certified by CSSC in process optimisation, efficiency improvement and AI integration.
 
-<br/>
-
-**DELF A1 & A2 · 2018**
-
+<img src="https://img.shields.io/badge/DELF_A1_%26_A2_%C2%B7_2018-db2777?style=for-the-badge" alt="DELF A1 &amp; A2 · 2018" /><br/>
 French language certifications from the Ministry of Education, France, up to A2 level.
 
-<br/>
-
-**Event Head, Invente · 2024**
-
+<img src="https://img.shields.io/badge/Event_Head%2C_Invente_%C2%B7_2024-0d9488?style=for-the-badge" alt="Event Head, Invente · 2024" /><br/>
 Led the CP-based technical event from planning to execution, including sponsorship and outreach.
 
 </details>
 
 ---
 
-## Let's Connect
+<img src="assets/h-connect.svg" width="100%" alt="Let's Connect" />
 
 [LinkedIn](https://www.linkedin.com/in/nithya-dharshini-uthayasankar/) · [Email](mailto:nithyadharshiniu3@gmail.com)
 
 Follow **#TechTeaWithNithya** on LinkedIn.
+
