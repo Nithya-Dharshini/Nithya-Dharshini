@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  MSc Data Science, University of Bristol<br/>
+  Masters in Data Science, University of Bristol<br/>
   BTech CSE, Shiv Nadar University Chennai
 </p>
 
