@@ -7,15 +7,16 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1XpWFHV6qieJtYhtHdeP8QXatGNp3woSZ/view">MSc Data Science, University of Bristol</a>
-  <br/>
-  <a href="https://drive.google.com/file/d/1XiA-u1y_NX2rPRKFMnA4YVhAZjKA5QIq/view">BTech CSE, Shiv Nadar University Chennai</a>
+  MSc Data Science, University of Bristol<br/>
+  BTech CSE, Shiv Nadar University Chennai
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nithya-dharshini-uthayasankar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:nithyadharshiniu3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+---
 
 <img src="assets/h-about.svg" width="100%" alt="About Me" />
 
