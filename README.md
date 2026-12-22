@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nithya Dharshini </h1>
+<h1 align="center">Hi, I'm Nithya Dharshini Uthayasankar</h1>
 
 <p align="center"><b>A tech-curious fresher looking to connect, learn and contribute in the following roles</b></p>
 
@@ -126,11 +126,5 @@ French language certifications from the Ministry of Education, France, up to A2 
 Led the CP-based technical event from planning to execution, including sponsorship and outreach.
 
 </details>
-
----
-
-<img src="assets/h-connect.svg" width="100%" alt="Let's Connect" />
-
-[LinkedIn](https://www.linkedin.com/in/nithya-dharshini-uthayasankar/) · [Email](mailto:nithyadharshiniu3@gmail.com)
 
 
