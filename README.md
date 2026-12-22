@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  MSc Data Science, University of Bristol<br/>
-  BTech CSE, Shiv Nadar University Chennai
+  [MSc Data Science, University of Bristol](https://drive.google.com/file/d/1XpWFHV6qieJtYhtHdeP8QXatGNp3woSZ/view?usp=sharing)<br/>
+  [BTech CSE, Shiv Nadar University Chennai](https://drive.google.com/file/d/1XiA-u1y_NX2rPRKFMnA4YVhAZjKA5QIq/view?usp=sharing)
 </p>
 
 <p align="center">
