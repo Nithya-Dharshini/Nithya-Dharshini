@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="56" viewBox="0 0 800 56"><style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:700;fill:#8b5cf6}.u{transform-origin:400px 46px;animation:g 1.2s ease-out both}@keyframes g{from{transform:scaleX(0)}}</style><defs><linearGradient id="a"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs><text x="400" y="30" text-anchor="middle">Let's Connect</text><rect class="u" x="350" y="44" width="100" height="4" rx="2" fill="url(#a)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="56" viewBox="0 0 800 56">
+  <text x="400" y="34" text-anchor="middle"
+        font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="24" font-weight="700" fill="#FFFFFF">Let's Connect</text>
+</svg>
