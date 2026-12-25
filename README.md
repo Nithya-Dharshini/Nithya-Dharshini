@@ -64,7 +64,7 @@ Taken from idea to Product Hunt launch
 
 <img src="assets/h-exp.svg" width="100%" alt="Experience" />
 
-<img src="assets/timeline.svg" width="100%" alt="Data Science &amp; Computer Vision Developer (MSc Dissertation), UK Antarctic Heritage Trust × University of Bristol, Jun – Sep 2026; Lead Data Science Consultant &amp; Project Advisor, 180 Degrees Consulting Bristol, Oct 2025 – Apr 2026; ML &amp; Data Science Intern, Econ Systems, Chennai, Aug – Sep 2025; Machine Learning Research Intern,  DRDO, CASDIC, Bangalore, Jan – Apr 2025; Product Management Intern &amp; Fellow, Foruppo, Remote, May – Nov 2024; Machine Learning Research Intern, IIIT Kancheepuram, Chennai, May – Jul 2024; Co-creator of a community-led holistic education startup, Wizoona, Jul 2024 – Present" />
+<img src="assets/timeline-v2.svg" width="100%" alt="Data Science &amp; Computer Vision Developer (MSc Dissertation), UK Antarctic Heritage Trust × University of Bristol, Jun – Sep 2026; Lead Data Science Consultant &amp; Project Advisor, 180 Degrees Consulting Bristol, Oct 2025 – Apr 2026; ML &amp; Data Science Intern, Econ Systems, Chennai, Aug – Sep 2025; Machine Learning Research Intern,  DRDO, CASDIC, Bangalore, Jan – Apr 2025; Product Management Intern &amp; Fellow, Foruppo, Remote, May – Nov 2024; Machine Learning Research Intern, IIIT Kancheepuram, Chennai, May – Jul 2024; Co-creator of a community-led holistic education startup, Wizoona, Jul 2024 – Present" />
 
 ---
 
