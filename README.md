@@ -98,7 +98,7 @@ Taken from idea to Product Hunt launch
 Recognised among the top 5% of University of Bristol students for this employability award.
 
 <img src="https://img.shields.io/badge/Young_Trailblazer_Fellow_%C2%B7_2024-0d9488?style=for-the-badge" alt="Young Trailblazer Fellow · 2024" /><br/>
-Selected for Wizoona's leadership programme, with direct mentorship from the founder and hands-on experience in team management and public speaking.
+Selected for Foruppo's leadership programme, with direct mentorship from the founder and hands-on experience in team management, leadership skills and public speaking.
 
 <img src="https://img.shields.io/badge/ACM_India_Winter_School_%C2%B7_2024-2563eb?style=for-the-badge" alt="ACM India Winter School · 2024" /><br/>
 Selected from national applicants for expert-led sessions on algorithms for Big Data and Machine Learning.
