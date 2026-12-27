@@ -25,7 +25,7 @@ I've always been the type to ask "why?" Why does this trend happen? Why do users
 
 It took me from the prestigious DRDO for machine learning research to leading a data science team for an NGO in Bristol. Along the way, I wanted to understand the product side too, so I joined a product fellowship and got to see ideas go from user needs to a Product Hunt launch. Now I love turning numbers into insights that make sense and drive action.
 
-Honestly, there's a pretty high chance you'll bump into me at a workshop or tech event. I enjoy the tech conversations, and I share what I learn through my series **#TechTeaWithNithya** on LinkedIN, spilling the tea on AI, analytics and data with takeaways you can actually use.
+You might just bump into me at a workshop or tech event! I enjoy meeting people, exchanging ideas and having conversations about all things tech. I also share things I learn through my LinkedIn series **#TechTeaWithNithya**, where I spill the tea on AI, analytics and data, with takeaways you can actually use.
 
 I'm always up to learn, collaborate and build where data, design and product thinking meet. 
 
