@@ -3,7 +3,7 @@
 <p align="center"><b>A tech-curious fresher looking to connect, learn and contribute</b></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=8B5CF6&center=true&vCenter=true&width=500&lines=Data+Scientist;Data+Analyst;ML+Engineer;Business+Analyst;AI+Product+Engineer" alt="Data Scientist · ML Engineer · Data Analyst · Business Analyst · AI Product Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=8B5CF6&center=true&vCenter=true&width=500&lines=AI+Engineer;ML+Engineer;Data+Engineer;Data+Scientist" alt="AI Engineer · ML Engineer · Data Engineer · Data Scientist" />
 </p>
 
 <p align="center">
