@@ -57,7 +57,7 @@ Taken from idea to Product Hunt launch
 <p align="center">
 <a href="https://github.com/Nithya-Dharshini/AI-metadata-system_UKAHT"><img src="assets/card-heritage.svg" width="32%" alt="AI Metadata System, MSc Dissertation · UKAHT: CLIP and Florence-2 for descriptions, tags and search; 1,009-image archive, deployed on AWS; Human review for uncertain results. Click to open repo" /></a>
 <a href="https://github.com/Nithya-Dharshini/radar-signal-deinterleaving_DRDO"><img src="assets/card-radar.svg" width="32%" alt="Radar Signal Deinterleaving, ML Research Intern · DRDO: Real-time models that separate mixed radar signals; Clustering on synthetic radar pulse data; Technical reports and presentations. Click to open repo" /></a>
-<a href="https://github.com/Nithya-Dharshini/RENS-Impact-Analytics"><img src="assets/card-rens.svg" width="32%" alt="RENS Impact Analytics, Data Dashboard · 180DC: Flask dashboard with interactive Plotly charts; pandas cleaning for activity and organisation data; Login, uploads and embeddable public charts. Click to open repo" /></a>
+<a href="https://github.com/Nithya-Dharshini/AWS-autoscaling-wordfreq"><img src="assets/card-aws.svg" width="32%" alt="AWS Auto-Scaling Pipeline, MSc Cloud Project: Event-driven word count with S3, SQS and EC2; Scales 1 to 7 instances on queue depth; Processing time cut from 15:32 to 8:10. Click to open repo" /></a>
 </p>
 
 
